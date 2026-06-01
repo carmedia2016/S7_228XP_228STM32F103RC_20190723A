@@ -1,0 +1,18 @@
+--cpu Cortex-M3
+".\objects\system_stm32.o"
+".\objects\startup_stm32f10x_hd.o"
+".\objects\main.o"
+".\objects\about_plc_run.o"
+".\objects\about_plc_test.o"
+".\objects\plc_run.o"
+".\objects\plc_test.o"
+".\objects\port.o"
+".\objects\public.o"
+".\objects\stm32flash.o"
+".\objects\timer.o"
+".\objects\uart.o"
+".\objects\uart_process.o"
+--strict --scatter ".\Objects\main.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\main.map" -o .\Objects\main.axf

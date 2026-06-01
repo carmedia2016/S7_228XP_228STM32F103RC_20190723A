@@ -1,0 +1,94 @@
+Dependencies for Project 'main', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (..\..\System_STM32\system_stm32.c)(0x5AED2BAC)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\system_stm32.o --omf_browse .\objects\system_stm32.crf --depend .\objects\system_stm32.d)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+F (..\..\System_STM32\startup_stm32f10x_hd.s)(0x5AED2BAC)(--cpu Cortex-M3 -g --apcs=interwork -IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include--pd "__UVISION_VERSION SETA 537" --pd "STM32F10X_HD SETA 1"--list .\listings\startup_stm32f10x_hd.lst --xref -o .\objects\startup_stm32f10x_hd.o --depend .\objects\startup_stm32f10x_hd.d)
+F (..\main.c)(0x5D35FF5F)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+I (..\..\BSP\port.h)(0x5AED2BA6)
+I (..\..\BSP\uart_process.h)(0x5AED2BA6)
+I (..\..\BSP\uart.h)(0x5AED2BA6)
+I (..\..\BSP\stm32flash.h)(0x5C124014)
+I (..\..\BSP\about_plc_run.h)(0x5C210E7A)
+F (..\..\BSP\about_plc_run.c)(0x5C210EEC)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\about_plc_run.o --omf_browse .\objects\about_plc_run.crf --depend .\objects\about_plc_run.d)
+I (..\..\BSP\about_plc_run.h)(0x5C210E7A)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+F (..\..\BSP\about_plc_test.c)(0x5AED2BA6)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\about_plc_test.o --omf_browse .\objects\about_plc_test.crf --depend .\objects\about_plc_test.d)
+I (..\..\BSP\about_plc_test.h)(0x5AED2BA6)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+F (..\..\BSP\plc_run.c)(0x5CA9E9F3)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\plc_run.o --omf_browse .\objects\plc_run.crf --depend .\objects\plc_run.d)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+I (..\..\BSP\about_plc_run.h)(0x5C210E7A)
+F (..\..\BSP\plc_test.c)(0x5AED2BA6)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\plc_test.o --omf_browse .\objects\plc_test.crf --depend .\objects\plc_test.d)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+I (..\..\BSP\about_plc_test.h)(0x5AED2BA6)
+F (..\..\BSP\port.c)(0x5D35FBE8)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\port.o --omf_browse .\objects\port.crf --depend .\objects\port.d)
+I (..\..\BSP\port.h)(0x5AED2BA6)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+F (..\..\BSP\public.c)(0x5D360140)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\public.o --omf_browse .\objects\public.crf --depend .\objects\public.d)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+I (..\..\BSP\stm32flash.h)(0x5C124014)
+I (..\..\BSP\timer.h)(0x5AED2BA6)
+I (..\..\BSP\port.h)(0x5AED2BA6)
+I (..\..\BSP\uart.h)(0x5AED2BA6)
+F (..\..\BSP\stm32flash.c)(0x5AED2BA6)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\stm32flash.o --omf_browse .\objects\stm32flash.crf --depend .\objects\stm32flash.d)
+I (..\..\BSP\stm32flash.h)(0x5C124014)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+F (..\..\BSP\timer.c)(0x5E899AD5)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\timer.o --omf_browse .\objects\timer.crf --depend .\objects\timer.d)
+I (..\..\BSP\timer.h)(0x5AED2BA6)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+F (..\..\BSP\uart.c)(0x5C188E1E)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\uart.o --omf_browse .\objects\uart.crf --depend .\objects\uart.d)
+I (..\..\BSP\uart.h)(0x5AED2BA6)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+I (..\..\BSP\uart_process.h)(0x5AED2BA6)
+I (..\..\BSP\stm32flash.h)(0x5C124014)
+F (..\..\BSP\uart_process.c)(0x5CA7B2A6)(-c --cpu Cortex-M3 -g -O1 -Otime --apcs=interwork -I ..\..\BSP -I ..\..\System_STM32-IC:\Users\Administrator\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD-o .\objects\uart_process.o --omf_browse .\objects\uart_process.crf --depend .\objects\uart_process.d)
+I (..\..\BSP\uart_process.h)(0x5AED2BA6)
+I (..\..\BSP\public.h)(0x5D3600A0)
+I (..\..\System_STM32\stm32reg.h)(0x5AED2BAC)
+I (..\..\System_STM32\system_stm32.h)(0x5AED2BAC)
+I (..\..\System_STM32\cortexm3reg.h)(0x5AED2BAC)
+I (..\..\BSP\plc_sfr.h)(0x5AED2BA6)
+I (..\..\BSP\uart.h)(0x5AED2BA6)
+I (..\..\BSP\stm32flash.h)(0x5C124014)
+I (..\..\BSP\about_plc_run.h)(0x5C210E7A)

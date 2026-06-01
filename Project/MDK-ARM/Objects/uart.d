@@ -1,0 +1,9 @@
+.\objects\uart.o: ..\..\BSP\uart.c
+.\objects\uart.o: ..\..\BSP\uart.h
+.\objects\uart.o: ..\..\BSP\public.h
+.\objects\uart.o: ..\..\System_STM32\stm32reg.h
+.\objects\uart.o: ..\..\System_STM32\system_stm32.h
+.\objects\uart.o: ..\..\System_STM32\cortexm3reg.h
+.\objects\uart.o: ..\..\BSP\plc_sfr.h
+.\objects\uart.o: ..\..\BSP\uart_process.h
+.\objects\uart.o: ..\..\BSP\stm32flash.h

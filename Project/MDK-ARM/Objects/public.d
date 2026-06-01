@@ -1,0 +1,10 @@
+.\objects\public.o: ..\..\BSP\public.c
+.\objects\public.o: ..\..\BSP\public.h
+.\objects\public.o: ..\..\System_STM32\stm32reg.h
+.\objects\public.o: ..\..\System_STM32\system_stm32.h
+.\objects\public.o: ..\..\System_STM32\cortexm3reg.h
+.\objects\public.o: ..\..\BSP\plc_sfr.h
+.\objects\public.o: ..\..\BSP\stm32flash.h
+.\objects\public.o: ..\..\BSP\timer.h
+.\objects\public.o: ..\..\BSP\port.h
+.\objects\public.o: ..\..\BSP\uart.h

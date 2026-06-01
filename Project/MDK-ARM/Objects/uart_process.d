@@ -1,0 +1,10 @@
+.\objects\uart_process.o: ..\..\BSP\uart_process.c
+.\objects\uart_process.o: ..\..\BSP\uart_process.h
+.\objects\uart_process.o: ..\..\BSP\public.h
+.\objects\uart_process.o: ..\..\System_STM32\stm32reg.h
+.\objects\uart_process.o: ..\..\System_STM32\system_stm32.h
+.\objects\uart_process.o: ..\..\System_STM32\cortexm3reg.h
+.\objects\uart_process.o: ..\..\BSP\plc_sfr.h
+.\objects\uart_process.o: ..\..\BSP\uart.h
+.\objects\uart_process.o: ..\..\BSP\stm32flash.h
+.\objects\uart_process.o: ..\..\BSP\about_plc_run.h

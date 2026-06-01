@@ -1,0 +1,11 @@
+.\objects\main.o: ..\main.c
+.\objects\main.o: ..\..\BSP\public.h
+.\objects\main.o: ..\..\System_STM32\stm32reg.h
+.\objects\main.o: ..\..\System_STM32\system_stm32.h
+.\objects\main.o: ..\..\System_STM32\cortexm3reg.h
+.\objects\main.o: ..\..\BSP\plc_sfr.h
+.\objects\main.o: ..\..\BSP\port.h
+.\objects\main.o: ..\..\BSP\uart_process.h
+.\objects\main.o: ..\..\BSP\uart.h
+.\objects\main.o: ..\..\BSP\stm32flash.h
+.\objects\main.o: ..\..\BSP\about_plc_run.h
